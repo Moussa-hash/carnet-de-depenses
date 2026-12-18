@@ -1,0 +1,9 @@
+
+donnees/depenses.json
+donnees/depenses.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
